@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff0f4"><meta name="description" content="碰一下，拆开一份只属于你的生日祝福。"><title>碰一下，生日快乐</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="sparkles" aria-hidden="true"></div>
+<main>
+ <section id="welcome" class="welcome">
+  <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+  <div class="gift" aria-hidden="true"><span class="bow">୨୧</span><div class="lid"></div><div class="box"></div><i></i></div>
+  <p class="small">这份惊喜，终于等到你</p><h1>碰一下，<br>把快乐送给你。</h1>
+  <p class="sub">一份甜甜的祝福，<br>一个只属于你的特别时刻。</p>
+  <button id="open" class="primary">拆开生日惊喜</button>
+  <p class="footnote">愿今天的你，被爱与快乐包围</p>
+ </section>
+ <section id="card" class="card" hidden>
+  <p class="eyebrow">TODAY IS ALL ABOUT YOU</p><p id="recipient" class="recipient">致今天最特别的你</p>
+  <h1>生日快乐<span>Happy Birthday</span></h1>
+  <figure><img src="assets/birthday-pink.jpg" alt="点亮蜡烛的粉色生日蛋糕，四周是气球与金色彩带" width="1672" height="941"><figcaption>今天，所有美好都属于你</figcaption></figure>
+  <p id="message" class="message"></p><div class="ornament" aria-hidden="true">✧</div>
+  <p id="wish-status" class="wish-status" role="status">闭上眼睛，许下一个小小的心愿</p>
+  <button id="wish" class="primary">许个生日愿望</button>
+  <div class="actions"><button id="edit">写专属祝福</button><button id="share">送出这份祝福</button></div>
+  <p class="footnote">愿每一岁，都奔赴热爱</p>
+  <details class="setup"><summary>把祝福装进 NFC 卡片</summary><p>复制这份祝福的网址，使用手机上的 NFC 写入工具，将它作为「网址 / URL」记录写入标签。朋友碰一下标签后，点击手机提示即可打开。</p><button id="copy">复制祝福网址</button><p class="note">手机需支持 NFC。不同手机的弹出方式可能不同；建议先测试链接能在朋友手机上打开，再写卡。</p></details>
+ </section>
+</main>
+<dialog id="editor"><form id="edit-form"><header><h2>把祝福写给 TA</h2><button type="button" id="close" aria-label="关闭">×</button></header><label for="name">称呼</label><input id="name" maxlength="20" placeholder="例如：小雨"><label for="greeting">生日祝福</label><textarea id="greeting" maxlength="160" rows="5"></textarea><button class="primary" type="submit">保存这份祝福</button><p class="note">内容会保存在分享网址中，请勿填写隐私信息。</p></form></dialog>
+<dialog id="link-dialog"><h2>复制这份祝福</h2><p>长按下方网址即可复制。</p><textarea id="link-text" readonly aria-label="祝福网址"></textarea><button id="link-close" class="primary">完成</button></dialog>
+<div id="toast" role="status" class="toast" hidden></div><div id="confetti" aria-hidden="true"></div>
+<script src="app.js"></script></body></html>
